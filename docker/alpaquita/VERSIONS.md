@@ -230,3 +230,5 @@ Alpaquita Linux is packaged using dates. This file contains all the versions dat
 - stream-glibc-261118: x86_64=261118 aarch64=261118
 - 23-musl-3.5: x86_64=261115 aarch64=261115
 - 23-glibc-3.5: x86_64=261119 aarch64=261119
+- 23-musl-3.6: x86_64=261120 aarch64=261121
+- 23-glibc-3.6: x86_64=261123 aarch64=261123
