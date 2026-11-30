@@ -30,8 +30,8 @@ Aliases:
 - `lts-musl`
 
 ## stream
-- `stream-glibc-261118`
-- `stream-musl-261118`
+- `stream-glibc-261129`
+- `stream-musl-261129`
 
 Aliases:
 - `stream-glibc`
